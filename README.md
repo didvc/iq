@@ -132,3 +132,11 @@ If you use or refer to this note, please cite it as follows:
 }
 ```
 
+<!-- BEGIN gh-mutual-linking -->
+
+---
+
+### Related projects
+
+- [**rpm-iq-exam**](https://github.com/didvc/rpm-iq-exam) — Free online IQ test based on Raven's Progressive Matrices with React and TypeScript. Cognitive assessment tool for pattern recognition and logical reasoning.
+<!-- END gh-mutual-linking -->
